@@ -6,6 +6,7 @@ Thème : Créer un jeu d'horreur - [Vidéo YouTube](https://www.youtube.com/watc
 
 > [!IMPORTANT]
 > Le jeu Gameboy final se trouve ici : https://github.com/Valmontechno/SummerPinesGB
+>
 > Rajouter dans /Assets/3D Models/Exterior/Suitcase_2/Suitcase_Textures [ce fichier](https://e.pcloud.link/publink/show?code=XZjtKEZ2vq8p1yhRifKzusAwURXxHjsWKy0)
 
 ## 👋 Participants :
