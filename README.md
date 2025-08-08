@@ -4,6 +4,9 @@ Un jeu développé par plusieurs volontaires qui n'ont pas pu se parler pendant 
 
 Thème : Créer un jeu d'horreur - [Vidéo YouTube](https://www.youtube.com/watch?v=yhg2J4ZQX3o)
 
+> [!IMPORTANT]
+> Le jeu Gameboy final se trouve ici : https://github.com/Valmontechno/SummerPinesGB
+>
 
 ## 👋 Participants :
 - Dev #1 : Boranj
