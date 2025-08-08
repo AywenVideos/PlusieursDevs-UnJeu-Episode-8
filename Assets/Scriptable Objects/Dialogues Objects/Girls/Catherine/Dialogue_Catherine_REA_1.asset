@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7f1f9cab96c1e449a9c0b34c5cdabb5, type: 3}
+  m_Name: Dialogue_Catherine_REA_1
+  m_EditorClassIdentifier: 
+  DialogueName: Dialogue 1
+  Description: 
+  DialogueCondition: 0
+  EventTriggeredAtEndDiscussion: {fileID: 0}
+  Replicas:
+  - Character: Ethan
+    color: {r: 1, g: 1, b: 1, a: 1}
+    Line: Salut ! Moi c'est Ethan !
+    Sound: {fileID: 8300000, guid: 7bd49251ee20644488148a62b5cc0275, type: 3}
+  - Character: Catherine
+    color: {r: 0.6245283, g: 1, b: 0.92641723, a: 1}
+    Line: Salut Ethan, moi c'est Catherine !
+    Sound: {fileID: 8300000, guid: a49278c4be57ca5438c799ae6aac386a, type: 3}
+  - Character: Ethan
+    color: {r: 1, g: 1, b: 1, a: 1}
+    Line: "Enchant\xE9 Alex !"
+    Sound: {fileID: 8300000, guid: 7bd49251ee20644488148a62b5cc0275, type: 3}
+  - Character: Catherine
+    color: {r: 0.62352943, g: 1, b: 0.92549026, a: 1}
+    Line: "Tu dis \xE7a parce que je ressemble \xE0 Alex de \"Minecraft\" et que
+      j'ai une t\xEAte carr\xE9e, c'est \xE7a ?"
+    Sound: {fileID: 8300000, guid: a49278c4be57ca5438c799ae6aac386a, type: 3}
+  - Character: Ethan
+    color: {r: 1, g: 1, b: 1, a: 1}
+    Line: "... Tu m'as grill\xE9."
+    Sound: {fileID: 8300000, guid: 7bd49251ee20644488148a62b5cc0275, type: 3}

@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7f1f9cab96c1e449a9c0b34c5cdabb5, type: 3}
+  m_Name: Dialogue_Sarah_MDA
+  m_EditorClassIdentifier: 
+  DialogueName: Dialogue
+  Description: 
+  DialogueCondition: 1
+  EventTriggeredAtEndDiscussion: {fileID: 0}
+  Replicas:
+  - Character: Sarah
+    color: {r: 0.6698113, g: 1, b: 0.82114774, a: 1}
+    Line: "Ethan, j'ai compt\xE9, \xE7a fait 3870 secondes que les adultes sont partis."
+    Sound: {fileID: 8300000, guid: a49278c4be57ca5438c799ae6aac386a, type: 3}
+  - Character: Sarah
+    color: {r: 0.71738714, g: 1, b: 0.6245283, a: 1}
+    Line: "\xC7a fait un peu plus d'une heure... Je commence \xE0 m'inqui\xE9ter..."
+    Sound: {fileID: 8300000, guid: a49278c4be57ca5438c799ae6aac386a, type: 3}
+  - Character: Ethan
+    color: {r: 1, g: 1, b: 1, a: 1}
+    Line: Ils... Ils se sont fait attaquer...
+    Sound: {fileID: 8300000, guid: 7bd49251ee20644488148a62b5cc0275, type: 3}
+  - Character: Sarah
+    color: {r: 0.7176471, g: 1, b: 0.62352943, a: 1}
+    Line: "... je vais compter autre chose. Ne pas stresser. Le nombre de secondes
+      jusqu'\xE0 ce qu'on vienne nous sauver. Un. Deux. Trois..."
+    Sound: {fileID: 8300000, guid: a49278c4be57ca5438c799ae6aac386a, type: 3}

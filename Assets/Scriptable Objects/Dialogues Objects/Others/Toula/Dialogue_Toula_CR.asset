@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7f1f9cab96c1e449a9c0b34c5cdabb5, type: 3}
+  m_Name: Dialogue_Toula_CR
+  m_EditorClassIdentifier: 
+  DialogueName: Dialogue 1
+  Description: Toula et Ethan
+  DialogueCondition: 3
+  EventTriggeredAtEndDiscussion: {fileID: 0}
+  Replicas:
+  - Character: Toula
+    color: {r: 1, g: 0.26729542, b: 0.91156965, a: 1}
+    Line: Wouaf wouaf !
+    Sound: {fileID: 8300000, guid: 7bd49251ee20644488148a62b5cc0275, type: 3}
+  - Character: Ethan
+    color: {r: 1, g: 1, b: 1, a: 1}
+    Line: Qu'est ce que tu fais dehors Toula ? C'est super dangereux !
+    Sound: {fileID: 8300000, guid: 7bd49251ee20644488148a62b5cc0275, type: 3}
+  - Character: Toula
+    color: {r: 1, g: 0, b: 0.8596134, a: 1}
+    Line: "*Toula vous montre un objet brillant par terre. A c\xF4t\xE9 d'une crotte
+      toute fraiche.*"
+    Sound: {fileID: 8300000, guid: 7bd49251ee20644488148a62b5cc0275, type: 3}

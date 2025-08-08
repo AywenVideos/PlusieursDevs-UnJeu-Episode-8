@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7f1f9cab96c1e449a9c0b34c5cdabb5, type: 3}
+  m_Name: Dialogue_Sarah_REA_2
+  m_EditorClassIdentifier: 
+  DialogueName: Dialogue
+  Description: 
+  DialogueCondition: 0
+  EventTriggeredAtEndDiscussion: {fileID: 0}
+  Replicas:
+  - Character: Sarah
+    color: {r: 0.6698113, g: 1, b: 0.82114774, a: 1}
+    Line: "Ethan, savais-tu que 95% de cette pi\xE8ce \xE9tait compos\xE9e de bois
+      ?"
+    Sound: {fileID: 8300000, guid: a49278c4be57ca5438c799ae6aac386a, type: 3}
+  - Character: Ethan
+    color: {r: 1, g: 1, b: 1, a: 1}
+    Line: "... ok ? Pourquoi tu me dis \xE7a ?"
+    Sound: {fileID: 8300000, guid: 7bd49251ee20644488148a62b5cc0275, type: 3}
+  - Character: Sarah
+    color: {r: 0.71738714, g: 1, b: 0.6245283, a: 1}
+    Line: Savais-tu que dans le monde, il y a plus de flamants roses en plastique
+      que de vrais flamants roses ?
+    Sound: {fileID: 8300000, guid: a49278c4be57ca5438c799ae6aac386a, type: 3}
+  - Character: Ethan
+    color: {r: 1, g: 1, b: 1, a: 1}
+    Line: "... t'es vraiment la nerd que tu penses \xEAtre."
+    Sound: {fileID: 8300000, guid: 7bd49251ee20644488148a62b5cc0275, type: 3}
+  - Character: Sarah
+    color: {r: 0.7176471, g: 1, b: 0.62352943, a: 1}
+    Line: "Savais-tu que ce jeu est cens\xE9 \xEAtre un jeu d'horreur mais il ne
+      fait pas peur car le d\xE9veloppeur s'est trop concentr\xE9 sur la putain de
+      gameboy?"
+    Sound: {fileID: 8300000, guid: a49278c4be57ca5438c799ae6aac386a, type: 3}
+  - Character: Ethan
+    color: {r: 1, g: 1, b: 1, a: 1}
+    Line: "Hein ?! Y'a que moi qui ai le droit de briser le 4\xE8me mur comme \xE7a
+      !!"
+    Sound: {fileID: 8300000, guid: 7bd49251ee20644488148a62b5cc0275, type: 3}
+  - Character: ???
+    color: {r: 1, g: 1, b: 1, a: 1}
+    Line: "Eh, oh ! Arr\xEAte de critiquer tes d\xE9veloppeurs ou on te supprime
+      ! >:("
+    Sound: {fileID: 8300000, guid: 7bd49251ee20644488148a62b5cc0275, type: 3}

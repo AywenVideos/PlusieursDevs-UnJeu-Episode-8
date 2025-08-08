@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7f1f9cab96c1e449a9c0b34c5cdabb5, type: 3}
+  m_Name: Dialogue_Cassie_REA
+  m_EditorClassIdentifier: 
+  DialogueName: Dialogue 1
+  Description: Ethan Et Cassie qui parlent
+  DialogueCondition: 0
+  EventTriggeredAtEndDiscussion: {fileID: 11400000, guid: 64062d16f17f447aca6ffe9655c92547, type: 2}
+  Replicas:
+  - Character: Ethan
+    color: {r: 1, g: 1, b: 1, a: 1}
+    Line: Salut ! Tu fais quoi toute seule ?
+    Sound: {fileID: 8300000, guid: 7bd49251ee20644488148a62b5cc0275, type: 3}
+  - Character: Cassie
+    color: {r: 0.82641506, g: 0.82641506, b: 0.82641506, a: 1}
+    Line: Je m'occupe de ce qui me regarde.
+    Sound: {fileID: 8300000, guid: a49278c4be57ca5438c799ae6aac386a, type: 3}
+  - Character: Ethan
+    color: {r: 1, g: 1, b: 1, a: 1}
+    Line: "Je vois... J'ai oubli\xE9 de me pr\xE9senter, moi c'est Ethan ! Et toi
+      ?"
+    Sound: {fileID: 8300000, guid: 7bd49251ee20644488148a62b5cc0275, type: 3}
+  - Character: Cassie
+    color: {r: 0.82745105, g: 0.82745105, b: 0.82745105, a: 1}
+    Line: ...Cassie.
+    Sound: {fileID: 8300000, guid: a49278c4be57ca5438c799ae6aac386a, type: 3}
+  - Character: Ethan
+    color: {r: 1, g: 1, b: 1, a: 1}
+    Line: Cassie, ok ! Est-ce que tu sais pourquoi y'a pas d'adultes ici ?
+    Sound: {fileID: 8300000, guid: 7bd49251ee20644488148a62b5cc0275, type: 3}
+  - Character: Cassie
+    color: {r: 0.82745105, g: 0.82745105, b: 0.82745105, a: 1}
+    Line: "Ils sont partis chercher les valises dans le bus. Mais... \xE7a commence
+      \xE0 faire longtemps l\xE0..."
+    Sound: {fileID: 8300000, guid: a49278c4be57ca5438c799ae6aac386a, type: 3}
+  - Character: Cassie
+    color: {r: 0.827451, g: 0.827451, b: 0.827451, a: 1}
+    Line: Tu veux pas aller voir ce qu'il se passe ? T'es un mec, toi.
+    Sound: {fileID: 8300000, guid: 7bd49251ee20644488148a62b5cc0275, type: 3}
+  - Character: Ethan
+    color: {r: 1, g: 1, b: 1, a: 1}
+    Line: Euh... Alors, sexiste ?
+    Sound: {fileID: 8300000, guid: a49278c4be57ca5438c799ae6aac386a, type: 3}
+  - Character: Ethan
+    color: {r: 1, g: 1, b: 1, a: 1}
+    Line: Mais oui, je peux essayer de les croiser sur le chemin.
+    Sound: {fileID: 8300000, guid: 7bd49251ee20644488148a62b5cc0275, type: 3}
+  - Character: Cassie
+    color: {r: 0.8113208, g: 0.8113208, b: 0.8113208, a: 1}
+    Line: Ouais, tu devrais.
+    Sound: {fileID: 8300000, guid: a49278c4be57ca5438c799ae6aac386a, type: 3}
+  - Character: Ethan
+    color: {r: 1, g: 1, b: 1, a: 1}
+    Line: "(Eh ben, c'est pas la charit\xE9 qui va l'\xE9touffer elle...)"
+    Sound: {fileID: 8300000, guid: a49278c4be57ca5438c799ae6aac386a, type: 3}

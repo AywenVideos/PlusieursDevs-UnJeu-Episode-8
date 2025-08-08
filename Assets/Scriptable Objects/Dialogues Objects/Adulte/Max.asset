@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7f1f9cab96c1e449a9c0b34c5cdabb5, type: 3}
+  m_Name: Max
+  m_EditorClassIdentifier: 
+  DialogueName: Max
+  Description: "Ethan Et Max apr\xE8s l'attaque"
+  DialogueCondition: 0
+  EventTriggeredAtEndDiscussion: {fileID: 11400000, guid: a75d736bd262248bc8941e744edd50cb, type: 2}
+  Replicas:
+  - Character: Ethan
+    color: {r: 1, g: 1, b: 1, a: 1}
+    Line: "Que vous est-il arriv\xE9 ?!!!"
+    Sound: {fileID: 8300000, guid: 066e105558b159d40a3fb5e5a9450ff9, type: 3}
+  - Character: Max
+    color: {r: 0.9496855, g: 0.63611, b: 0.63611, a: 1}
+    Line: "On s\u2019est fait attaquer par une cr\xE9ature."
+    Sound: {fileID: 8300000, guid: d443a03d059ec674bb19cba93c701660, type: 3}
+  - Character: Ethan
+    color: {r: 1, g: 1, b: 1, a: 1}
+    Line: Hein ?? Quoi ?
+    Sound: {fileID: 8300000, guid: 7bd49251ee20644488148a62b5cc0275, type: 3}
+  - Character: Max
+    color: {r: 0.9529412, g: 0.6392157, b: 0.6392157, a: 1}
+    Line: "Et elle a pris les cl\xE9s du bus... Dieu seul sait o\xF9 elle les a d\xE9pos\xE9es..."
+    Sound: {fileID: 8300000, guid: d443a03d059ec674bb19cba93c701660, type: 3}
+  - Character: Max
+    color: {r: 1, g: 0, b: 0, a: 1}
+    Line: "Trouve de quoi te d\xE9fendre, r\xE9cup\xE8re les cl\xE9s et VA-T\u2019EN
+      !!"
+    Sound: {fileID: 8300000, guid: d443a03d059ec674bb19cba93c701660, type: 3}
+  - Character: Max
+    color: {r: 0.9529412, g: 0.6392157, b: 0.6392157, a: 1}
+    Line: "Pr\xE9viens les filles, elles te seront s\xFBrement d'une grande aide."
+    Sound: {fileID: 8300000, guid: d443a03d059ec674bb19cba93c701660, type: 3}
+  - Character: Max
+    color: {r: 0.9529412, g: 0.6392157, b: 0.6392157, a: 1}
+    Line: "Tu n'y arriveras pas tout seul. Dis-leur que le monstre joue au jeu de
+      M\xE9duse !!"
+    Sound: {fileID: 8300000, guid: d443a03d059ec674bb19cba93c701660, type: 3}
+  - Character: Ethan
+    color: {r: 0.735849, g: 0.3713955, b: 0.3713955, a: 1}
+    Line: "M\xE9duse ? Un jeu ? Je comprends rien !"
+    Sound: {fileID: 8300000, guid: c40c231abf0a0f74797357a59d71630b, type: 3}
+  - Character: Max
+    color: {r: 0.735849, g: 0.3713955, b: 0.3713955, a: 1}
+    Line: Je veux... ma maman... j'ai mal...
+    Sound: {fileID: 8300000, guid: c40c231abf0a0f74797357a59d71630b, type: 3}
+  - Character: Ethan
+    color: {r: 0.9529412, g: 0.6392157, b: 0.6392157, a: 1}
+    Line: "(Il nage en plein d\xE9lire...)"
+    Sound: {fileID: 8300000, guid: c40c231abf0a0f74797357a59d71630b, type: 3}

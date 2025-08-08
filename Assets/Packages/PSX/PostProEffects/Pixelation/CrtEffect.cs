@@ -1,0 +1,48 @@
+using UnityEngine;
+using UnityEngine.Rendering;
+using UnityEngine.Rendering.HighDefinition;
+using System;
+
+[Serializable, VolumeComponentMenu("Post-processing/Custom/CRT")]
+public sealed class CrtEffect : CustomPostProcessVolumeComponent, IPostProcessComponent
+{
+    [Tooltip("Controls the intensity of the effect.")]
+    public FloatParameter Curvature = new(0f);
+    public FloatParameter Vigniette = new(0f);
+    public BoolParameter  Enable    = new(true);
+
+    private Material m_Material;
+
+    public bool IsActive() => m_Material != null && Curvature.value >= 0f;
+
+    public override CustomPostProcessInjectionPoint injectionPoint => CustomPostProcessInjectionPoint.BeforePostProcess;
+
+    private const string kShaderName = "Shader Graphs/CRT";
+
+    public override void Setup()
+    {
+        if (Shader.Find(kShaderName) != null)
+            m_Material = new Material(Shader.Find(kShaderName));
+        else
+            Debug.LogError($"Unable to find shader '{kShaderName}'. Post Process Volume CRTEffect is unable to load.");
+    }
+
+    public override void Render(CommandBuffer cmd, HDCamera camera, RTHandle source, RTHandle destination)
+    {
+        if (m_Material == null)
+            return;
+
+        m_Material.SetFloat("_Curvature", Curvature.value);
+        m_Material.SetFloat("_Vigniette", Vigniette.value);
+        m_Material.SetFloat("_Enable", Enable.value ? 1 : 0);
+        cmd.Blit(source, destination, m_Material, 0);
+
+        //Aprender diferencia entre Blit y esta funcion
+        //HDUtils.DrawFullScreen(cmd, m_Material, destination, shaderPassId: 0);
+    }
+
+    public override void Cleanup()
+    {
+        CoreUtils.Destroy(m_Material);
+    }
+}

@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7f1f9cab96c1e449a9c0b34c5cdabb5, type: 3}
+  m_Name: Dialogue_Cassie_MDA
+  m_EditorClassIdentifier: 
+  DialogueName: Dialogue 1
+  Description: Ethan Et Cassie qui parlent
+  DialogueCondition: 1
+  EventTriggeredAtEndDiscussion: {fileID: 0}
+  Replicas:
+  - Character: Ethan
+    color: {r: 1, g: 1, b: 1, a: 1}
+    Line: Ils sont... morts...
+    Sound: {fileID: 8300000, guid: 7bd49251ee20644488148a62b5cc0275, type: 3}
+  - Character: Cassie
+    color: {r: 0.82745105, g: 0.82745105, b: 0.82745105, a: 1}
+    Line: '... '
+    Sound: {fileID: 8300000, guid: a49278c4be57ca5438c799ae6aac386a, type: 3}
+  - Character: Cassie
+    color: {r: 1, g: 0, b: 0, a: 1}
+    Line: Je... je dois... je dois sortir... je peux plus respirer...
+    Sound: {fileID: 8300000, guid: 7bd49251ee20644488148a62b5cc0275, type: 3}
+  - Character: Ethan
+    color: {r: 1, g: 1, b: 1, a: 1}
+    Line: Wow euh... t'as besoin de quelque chose ?
+    Sound: {fileID: 8300000, guid: 7bd49251ee20644488148a62b5cc0275, type: 3}
+  - Character: Cassie
+    color: {r: 1, g: 0, b: 0, a: 1}
+    Line: JE DOIS SORTIR LAISSE-MOI SORTIR !
+    Sound: {fileID: 8300000, guid: a49278c4be57ca5438c799ae6aac386a, type: 3}
+  - Character: Cassie
+    color: {r: 1, g: 0, b: 0, a: 1}
+    Line: "(elle sort et miam miam d\xE9licieux go\xFBter pour la cr\xE9ature !)"
+    Sound: {fileID: 8300000, guid: a49278c4be57ca5438c799ae6aac386a, type: 3}

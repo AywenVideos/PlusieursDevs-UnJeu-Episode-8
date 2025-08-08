@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7f1f9cab96c1e449a9c0b34c5cdabb5, type: 3}
+  m_Name: Dialogue_Ambre_MDA
+  m_EditorClassIdentifier: 
+  DialogueName: Dialogue 1
+  Description: Ambre et Ethan
+  DialogueCondition: 1
+  EventTriggeredAtEndDiscussion: {fileID: 0}
+  Replicas:
+  - Character: Ambre
+    color: {r: 0.7100554, g: 0.41320753, b: 1, a: 1}
+    Line: "Tout va bien Ethan ? Tu sembles stress\xE9."
+    Sound: {fileID: 8300000, guid: a49278c4be57ca5438c799ae6aac386a, type: 3}
+  - Character: Ethan
+    color: {r: 1, g: 1, b: 1, a: 1}
+    Line: Je... j'ai vu un... monstre dehors... Et les anims... ils sont... Et le
+      jeu...
+    Sound: {fileID: 8300000, guid: 7bd49251ee20644488148a62b5cc0275, type: 3}
+  - Character: Ambre
+    color: {r: 0.70980394, g: 0.41176474, b: 1, a: 1}
+    Line: "Un monstre ? Dehors ? Un jeu ? Calme toi, et reprends depuis le d\xE9but."
+    Sound: {fileID: 8300000, guid: a49278c4be57ca5438c799ae6aac386a, type: 3}
+  - Character: Ethan
+    color: {r: 1, g: 1, b: 1, a: 1}
+    Line: '*Ethan raconte sa discussion avec Max."'
+    Sound: {fileID: 8300000, guid: 7bd49251ee20644488148a62b5cc0275, type: 3}
+  - Character: Ambre
+    color: {r: 0.70980394, g: 0.4117647, b: 1, a: 1}
+    Line: "Ok. Ok ok. Gardons notre calme... Le jeu de la M\xE9duse... Jade. Jade
+      conna\xEEt ce jeu."
+    Sound: {fileID: 8300000, guid: 7bd49251ee20644488148a62b5cc0275, type: 3}
+  - Character: Ambre
+    color: {r: 0.70980394, g: 0.4117647, b: 1, a: 1}
+    Line: "Va la voir, elle pourra s\xFBrement t'en dire plus. Et Ethan ? Sois prudent."
+    Sound: {fileID: 8300000, guid: 7bd49251ee20644488148a62b5cc0275, type: 3}

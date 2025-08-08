@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7f1f9cab96c1e449a9c0b34c5cdabb5, type: 3}
+  m_Name: Dialogue_Ambre_REA_2
+  m_EditorClassIdentifier: 
+  DialogueName: Dialogue 2
+  Description: Ambre et Ehtann qui parle
+  DialogueCondition: 0
+  EventTriggeredAtEndDiscussion: {fileID: 0}
+  Replicas:
+  - Character: Emily
+    color: {r: 1, g: 0.6, b: 0.6, a: 1}
+    Line: "\xC7a te dit qu'on joue ensemble ?"
+    Sound: {fileID: 8300000, guid: a49278c4be57ca5438c799ae6aac386a, type: 3}
+  - Character: Ethan
+    color: {r: 1, g: 1, b: 1, a: 1}
+    Line: J'ai pris qu'un seul jeu avec moi... Et j'ai aussi d'autres outils dessus,
+      faut que je comprenne comment ils marchent.
+    Sound: {fileID: 8300000, guid: 7bd49251ee20644488148a62b5cc0275, type: 3}
+  - Character: Emily
+    color: {r: 1, g: 0.6, b: 0.6, a: 1}
+    Line: "Des outils ? \xC7a pourrait \xEAtre utile dans ce coin paum\xE9 !"
+    Sound: {fileID: 8300000, guid: a49278c4be57ca5438c799ae6aac386a, type: 3}
+  - Character: Emily
+    color: {r: 1, g: 1, b: 1, a: 1}
+    Line: "N'oublie pas que je peux te passer des piles si ta Gameboy est \xE0 plat
+      !"
+    Sound: {fileID: 8300000, guid: 7bd49251ee20644488148a62b5cc0275, type: 3}

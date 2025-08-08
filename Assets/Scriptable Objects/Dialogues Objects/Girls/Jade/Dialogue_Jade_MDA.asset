@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7f1f9cab96c1e449a9c0b34c5cdabb5, type: 3}
+  m_Name: Dialogue_Jade_MDA
+  m_EditorClassIdentifier: 
+  DialogueName: Dialogue 1
+  Description: 
+  DialogueCondition: 1
+  EventTriggeredAtEndDiscussion: {fileID: 0}
+  Replicas:
+  - Character: Ethan
+    color: {r: 1, g: 1, b: 1, a: 1}
+    Line: "Jade ! Tu connais le jeu de la M\xE9duse ?"
+    Sound: {fileID: 8300000, guid: 7bd49251ee20644488148a62b5cc0275, type: 3}
+  - Character: Jade
+    color: {r: 0.97735846, g: 0.61140966, b: 0.36697033, a: 1}
+    Line: "Tu veux dire le jeu de M\xE9duse ?"
+    Sound: {fileID: 8300000, guid: a49278c4be57ca5438c799ae6aac386a, type: 3}
+  - Character: Ethan
+    color: {r: 1, g: 1, b: 1, a: 1}
+    Line: "Euh.. Ouais c'est \xE7a !"
+    Sound: {fileID: 8300000, guid: 7bd49251ee20644488148a62b5cc0275, type: 3}
+  - Character: Jade
+    color: {r: 0.98039216, g: 0.6117647, b: 0.37254903, a: 1}
+    Line: "Y'a un joueur qui est M\xE9duse, et qui ne peut pas bouger tant que tu
+      le regardes dans les yeux. Par contre, il se d\xE9place quand tu le regardes
+      pas"
+    Sound: {fileID: 8300000, guid: 7bd49251ee20644488148a62b5cc0275, type: 3}
+  - Character: Ethan
+    color: {r: 1, g: 1, b: 1, a: 1}
+    Line: "Ok. Regarder la cr\xE9ature. Ne pas arr\xEAter."
+    Sound: {fileID: 8300000, guid: 7bd49251ee20644488148a62b5cc0275, type: 3}
+  - Character: Jade
+    color: {r: 0.98039216, g: 0.6117647, b: 0.37254903, a: 1}
+    Line: "Pourquoi tu me demandes ? Quelle cr\xE9ature ?"
+    Sound: {fileID: 8300000, guid: 7bd49251ee20644488148a62b5cc0275, type: 3}
+  - Character: Ethan
+    color: {r: 1, g: 1, b: 1, a: 1}
+    Line: Je t'expliquerais plus tard, merci !
+    Sound: {fileID: 8300000, guid: 7bd49251ee20644488148a62b5cc0275, type: 3}
